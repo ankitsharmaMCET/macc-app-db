@@ -110,7 +110,7 @@ export default function MACCAppInner() {
         setDataLoaded(true);
       } catch (error) {
         console.error("Failed to load initial data:", error);
-        setDataError(`Failed to load data: ${error.message}. Please ensure all data files are in your 'public/data' directory.`);
+        setDataError(`Failed to load data: ${error.message}. Please ensure all data files are in your  'public/data' directory.`);
         setDataLoaded(true);
       }
     }
